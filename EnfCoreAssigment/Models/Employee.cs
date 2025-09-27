@@ -31,7 +31,7 @@ namespace AssigmentENF.Models
 
         public int Al_Id { get; set; }
 
-        public AirLine AirLineWork { get; set; }
+        public AirLine? AirLineWork { get; set; }
 
 
     }

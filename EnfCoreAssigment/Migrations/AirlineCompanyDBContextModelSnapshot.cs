@@ -58,7 +58,7 @@ namespace EnfCoreAssigment.Migrations
 
                     b.HasIndex("AirlineId");
 
-                    b.ToTable("AirCrafts");
+                    b.ToTable("AirCrafts", (string)null);
                 });
 
             modelBuilder.Entity("AssigmentENF.Models.AirLine", b =>
@@ -85,7 +85,7 @@ namespace EnfCoreAssigment.Migrations
 
                     b.HasKey("AirLineId");
 
-                    b.ToTable("AirLines");
+                    b.ToTable("AirLines", (string)null);
                 });
 
             modelBuilder.Entity("AssigmentENF.Models.Employee", b =>
@@ -131,7 +131,7 @@ namespace EnfCoreAssigment.Migrations
 
                     b.HasIndex("Al_Id");
 
-                    b.ToTable("Employees");
+                    b.ToTable("Employees", (string)null);
                 });
 
             modelBuilder.Entity("AssigmentENF.Models.Route", b =>
@@ -164,7 +164,7 @@ namespace EnfCoreAssigment.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Routes");
+                    b.ToTable("Routes", (string)null);
                 });
 
             modelBuilder.Entity("AssigmentENF.Models.Transaction01", b =>
@@ -193,7 +193,7 @@ namespace EnfCoreAssigment.Migrations
 
                     b.HasIndex("Al_Id");
 
-                    b.ToTable("Transaction01s");
+                    b.ToTable("Transaction01s", (string)null);
                 });
 
             modelBuilder.Entity("EnfCoreAssigment.Models.AircraftRoute", b =>
@@ -225,7 +225,7 @@ namespace EnfCoreAssigment.Migrations
 
                     b.HasIndex("RouteId");
 
-                    b.ToTable("AirCarft_Routes");
+                    b.ToTable("AirCarft_Routes", (string)null);
                 });
 
             modelBuilder.Entity("EnfCoreAssigment.Models.Crew", b =>
@@ -258,7 +258,7 @@ namespace EnfCoreAssigment.Migrations
                     b.HasIndex("AirCraftId")
                         .IsUnique();
 
-                    b.ToTable("Crew");
+                    b.ToTable("Crew", (string)null);
                 });
 
             modelBuilder.Entity("AssigmentENF.Models.AirCraft", b =>
